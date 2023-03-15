@@ -1,0 +1,8 @@
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\bin\Release\CD.exe.config
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\bin\Release\CD.exe
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\bin\Release\CD.pdb
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\obj\Release\CD.csproj.AssemblyReference.cache
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\obj\Release\CD.csproj.CoreCompileInputs.cache
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\obj\Release\CD.exe
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\obj\Release\CD.pdb
+C:\Users\Claritsa\source\repos\appSiat_UEB\CD\obj\Release\CD.csproj.SuggestedBindingRedirects.cache

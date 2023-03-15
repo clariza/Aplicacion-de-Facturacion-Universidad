@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <_PublishTargetUrl>C:\Users\Claritsa\Desktop\publicadoU.E.B</_PublishTargetUrl>
+    <History>True|2023-03-13T21:33:51.7890042Z;True|2023-03-09T12:24:24.4658100-04:00;True|2023-03-09T11:54:28.2478254-04:00;True|2023-03-09T11:53:01.9676696-04:00;True|2023-02-24T16:57:35.1568097-04:00;True|2023-02-13T11:04:25.3767387-04:00;True|2023-02-13T11:04:19.0499818-04:00;True|2023-01-27T20:09:22.4688207-04:00;True|2023-01-27T15:52:22.5488207-04:00;True|2023-01-27T13:54:41.1818348-04:00;True|2023-01-26T21:23:30.5937374-04:00;True|2023-01-26T01:27:32.6018150-04:00;True|2023-01-26T01:22:22.8068181-04:00;True|2023-01-26T01:13:33.7775924-04:00;True|2023-01-06T15:20:04.3630944-04:00;True|2023-01-06T11:46:43.4449928-04:00;True|2023-01-06T11:24:41.8763735-04:00;True|2023-01-06T11:24:17.2073106-04:00;True|2023-01-04T18:18:16.1720194-04:00;True|2023-01-04T18:18:05.7979309-04:00;True|2022-09-25T18:07:11.3079814-04:00;True|2022-09-25T18:07:02.3183361-04:00;True|2022-12-30T21:35:46.4124443-04:00;True|2022-12-30T19:58:48.8899019-04:00;True|2022-12-30T19:56:18.4042495-04:00;True|2022-12-30T18:50:32.0374539-04:00;True|2022-12-30T18:49:23.7182625-04:00;True|2022-12-30T18:21:57.8849764-04:00;True|2022-09-25T18:19:06.4753102-04:00;True|2022-12-27T21:57:13.9339346-04:00;True|2022-09-25T21:40:34.0710859-04:00;True|2022-12-17T00:41:53.3912140-04:00;True|2022-12-14T00:18:51.7768061-04:00;True|2022-12-13T13:14:07.2973991-04:00;True|2022-12-13T13:13:51.2091658-04:00;True|2022-12-13T13:04:40.3348770-04:00;True|2022-12-13T12:56:32.3199252-04:00;True|2022-12-13T12:56:05.1979310-04:00;True|2022-12-13T12:49:52.9704917-04:00;True|2022-12-13T12:45:08.7960090-04:00;True|2022-12-13T12:38:25.2328625-04:00;True|2022-09-25T12:16:57.5336527-04:00;True|2022-12-13T11:57:15.5420150-04:00;True|2022-09-25T11:42:44.9870897-04:00;True|2022-12-13T11:31:28.1611589-04:00;True|2022-12-13T11:26:03.0747952-04:00;True|2022-09-25T11:24:43.9189860-04:00;True|2022-09-25T11:10:53.5701964-04:00;True|2022-12-13T10:02:37.4180768-04:00;True|2022-09-25T09:55:48.8689781-04:00;True|2022-12-13T01:29:17.7222994-04:00;True|2022-12-13T01:29:10.0593634-04:00;True|2022-12-10T01:27:29.0551688-04:00;True|2022-12-04T23:47:36.5231753-04:00;True|2022-12-04T01:07:56.7426296-04:00;True|2022-12-04T01:07:13.2433816-04:00;True|2022-09-25T12:54:50.2331973-04:00;True|2022-11-30T23:00:50.1948041-04:00;True|2022-11-30T18:22:01.7673190-04:00;True|2022-11-30T18:21:30.8715447-04:00;True|2022-09-25T18:17:46.8537352-04:00;True|2022-11-30T17:56:33.6036830-04:00;True|2022-09-25T17:52:33.9863972-04:00;True|2022-09-25T17:31:31.5561375-04:00;True|2022-11-30T10:29:27.9109522-04:00;True|2022-11-26T10:38:56.6776746-04:00;True|2022-09-26T00:42:14.8755356-04:00;True|2022-09-25T19:59:11.6889961-04:00;True|2022-11-24T02:44:19.5607391-04:00;True|2022-09-25T13:30:41.2175391-04:00;True|2022-09-25T13:23:01.4992019-04:00;True|2022-10-28T16:29:17.8311299-04:00;True|2022-10-28T16:29:13.0563961-04:00;True|2022-09-25T16:14:59.6454794-04:00;True|2022-10-28T15:49:54.6732009-04:00;True|2022-10-28T15:04:01.0273386-04:00;True|2022-10-28T15:02:53.4762607-04:00;True|2022-09-25T14:06:42.5445703-04:00;True|2022-10-24T09:53:22.7829897-04:00;True|2022-10-24T09:53:14.0153774-04:00;True|2022-10-24T09:52:58.4659267-04:00;True|2022-10-21T17:14:44.1913382-04:00;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="App.config">
+      <publishTime>10/26/2022 18:00:56</publishTime>
+    </File>
+    <File Include="bin/AjaxControlToolkit.dll">
+      <publishTime>02/03/2017 12:01:24</publishTime>
+    </File>
+    <File Include="bin/CD.exe">
+      <publishTime>03/13/2023 17:33:49</publishTime>
+    </File>
+    <File Include="bin/CD.exe.config">
+      <publishTime>12/07/2022 10:22:51</publishTime>
+    </File>
+    <File Include="bin/CD.pdb">
+      <publishTime>03/13/2023 17:33:49</publishTime>
+    </File>
+    <File Include="bin/CN.exe">
+      <publishTime>03/13/2023 17:33:49</publishTime>
+    </File>
+    <File Include="bin/CN.exe.config">
+      <publishTime>12/07/2022 09:32:24</publishTime>
+    </File>
+    <File Include="bin/CN.pdb">
+      <publishTime>03/13/2023 17:33:49</publishTime>
+    </File>
+    <File Include="bin/CP.dll">
+      <publishTime>03/13/2023 17:33:50</publishTime>
+    </File>
+    <File Include="bin/CP.pdb">
+      <publishTime>03/13/2023 17:33:50</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Threading.Tasks.dll">
+      <publishTime>04/16/2013 13:20:58</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Threading.Tasks.Extensions.Desktop.dll">
+      <publishTime>04/16/2013 13:20:58</publishTime>
+    </File>
+    <File Include="bin/Microsoft.Threading.Tasks.Extensions.dll">
+      <publishTime>04/16/2013 13:20:58</publishTime>
+    </File>
+    <File Include="bin/Newtonsoft.Json.dll">
+      <publishTime>03/24/2018 13:44:14</publishTime>
+    </File>
+    <File Include="bin/System.IO.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.dll">
+      <publishTime>08/08/2012 13:58:44</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.WebRequest.dll">
+      <publishTime>08/08/2012 13:58:44</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>05/11/2016 00:57:14</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.Encoding.dll">
+      <publishTime>05/11/2016 00:57:08</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.Primitives.dll">
+      <publishTime>05/11/2016 00:57:18</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>05/11/2016 00:57:18</publishTime>
+    </File>
+    <File Include="bin/System.Threading.Tasks.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="css/estilo.css">
+      <publishTime>09/25/2022 18:16:14</publishTime>
+    </File>
+    <File Include="Inicio.aspx">
+      <publishTime>03/13/2023 17:08:31</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>03/13/2023 17:33:50</publishTime>
+    </File>
+  </ItemGroup>
+</Project>
